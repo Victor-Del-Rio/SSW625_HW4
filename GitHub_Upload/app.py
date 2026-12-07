@@ -6,8 +6,7 @@ from controller import GeminiPlanner,ModelUnavailable,investigate,request_finger
 ROOT=pathlib.Path(__file__).resolve().parent
 st.set_page_config(page_title='Pip · Bug Detective',page_icon='🔎',layout='wide')
 st.markdown('''<style>
-.stApp {background:#f5f7fb;color:#17304a} h1,h2,h3{color:#17304a} .block-container{max-width:1120px;padding-top:2rem}
-div[data-testid="stMetric"]{background:white;border:1px solid #dce5ef;border-radius:14px;padding:14px}
+.block-container {max-width:1120px;padding-top:4.5rem}
 .pip-card{background:#17304a;color:white;padding:24px 28px;border-radius:18px;margin-bottom:18px}
 .pip-card p{color:#dfebf8;margin:5px 0}.pip-kicker{letter-spacing:.12em;font-size:12px;color:#99d9db}
 </style>''',unsafe_allow_html=True)
