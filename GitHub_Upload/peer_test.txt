@@ -1,0 +1,15 @@
+PIP CLASSMATE TRIAL - PLEASE TRY WITHOUT HELP
+1. Open the public app URL in a private/signed-out window.
+2. Select Calculator and click Run my buddy with the default request.
+3. Find the actual test output and explain what failed in your own words.
+4. Click Reset, select Task counter, and investigate it.
+5. Ask for one suggested next test; distinguish the suggestion from an observed failure.
+6. Open Replay a saved run and tell whether that is a fresh run.
+
+Please send Victor:
+- One confusing part (quote the label or describe the moment).
+- One concrete improvement you would like.
+- Whether you could use it without signing in or entering a key.
+- Whether Calculator and Task counter remained clearly separate after Reset.
+
+Victor records the actual feedback, date, and resulting change. Do not invent a peer response.

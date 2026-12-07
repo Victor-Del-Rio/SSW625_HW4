@@ -1,0 +1,8 @@
+TWO-MINUTE BACKUP RECORDING (CAPTURE THE ACTUAL LIVE APP)
+00:00-00:15: Show the public URL and Pip's two-sentence purpose. State the model identifier.
+00:15-00:45: Choose Calculator. Click Run my buddy. Show the model-selected inspect_case and run_checks actions.
+00:45-01:10: Expand actual pytest output. Point to 7/2 returning 3 while the requirement says 3.5. Distinguish a suggestion from an applied repair.
+01:10-01:35: Reset. Choose Task counter. Run it and show the passing result. Note that passing supplied checks is not proof of perfection.
+01:35-01:50: Show a changed request or an actual saved trace illustrating evidence informing the conclusion.
+01:50-02:00: Show clearly labeled Replay a saved run and one limitation.
+Do not show API keys, Streamlit Secrets, or account credential screens. If free-tier latency is long, preserve truth and explain the wait; do not replace a live run with an unlabeled replay.
